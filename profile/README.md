@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/capinaut/.github/main/profile/logo-dark.svg">
+  <img src="https://raw.githubusercontent.com/capinaut/.github/main/profile/logo-light.svg" alt="Capinaut logo" width="72">
+</picture>
+
 # Capinaut
 
 **Research in quiet.** Capinaut is an open-source, local-first workspace for fundamental equity research, driven by the agent harness you already use (Claude Code, Codex). No tickers, no nudges, no noise: just companies, their sources, and the time to think.
